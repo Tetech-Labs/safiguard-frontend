@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --safi-primary: #1b5e20;
+    --safi-secondary: #ff6f00;
+    --safi-accent: #0277bd;
+    --safi-background: #fafafa;
+    --safi-surface: #ffffff;
+    --safi-error: #d32f2f;
+    --safi-warning: #f57c00;
+    --safi-success: #388e3c;
+    --safi-info: #0288d1;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply font-sans text-gray-900;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    @apply border-gray-200;
+  }
+}
+
+@layer components {
+  .safi-card {
+    @apply rounded-safi border border-gray-100 bg-white p-6 shadow-safi transition-shadow hover:shadow-safi-lg;
+  }
+
+  .safi-btn-primary {
+    @apply inline-flex items-center justify-center rounded-safi bg-safi-primary px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-safi-primary-800 focus:outline-none focus:ring-2 focus:ring-safi-primary focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .safi-btn-secondary {
+    @apply inline-flex items-center justify-center rounded-safi border border-safi-secondary bg-transparent px-4 py-2.5 text-sm font-medium text-safi-secondary transition-colors hover:bg-safi-secondary-50 focus:outline-none focus:ring-2 focus:ring-safi-secondary focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .safi-btn-accent {
+    @apply inline-flex items-center justify-center rounded-safi bg-safi-accent px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-safi-accent-700 focus:outline-none focus:ring-2 focus:ring-safi-accent focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .safi-input {
+    @apply w-full rounded-safi border border-gray-300 bg-white px-3 py-2.5 text-sm placeholder-gray-400 transition-colors focus:border-safi-primary focus:outline-none focus:ring-1 focus:ring-safi-primary;
+  }
+
+  .safi-label {
+    @apply mb-1.5 block text-sm font-medium text-gray-700;
+  }
+
+  .safi-badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .safi-badge-success {
+    @apply safi-badge bg-green-100 text-green-800;
+  }
+
+  .safi-badge-warning {
+    @apply safi-badge bg-orange-100 text-orange-800;
+  }
+
+  .safi-badge-error {
+    @apply safi-badge bg-red-100 text-red-800;
+  }
+
+  .safi-badge-info {
+    @apply safi-badge bg-blue-100 text-blue-800;
+  }
+
+  .safi-section-title {
+    @apply text-2xl font-bold text-gray-900;
+  }
+
+  .safi-section-subtitle {
+    @apply mt-1 text-sm text-gray-500;
+  }
+
+  .safi-stat-value {
+    @apply text-3xl font-bold tracking-tight;
+  }
+
+  .safi-stat-label {
+    @apply text-sm font-medium text-gray-500;
+  }
+}
+
+@layer utilities {
+  .safi-gradient-primary {
+    @apply bg-gradient-to-r from-safi-primary to-safi-primary-700;
+  }
+
+  .safi-gradient-hero {
+    @apply bg-gradient-to-br from-safi-primary via-safi-primary-800 to-safi-accent;
+  }
+
+  .safi-text-gradient {
+    @apply bg-gradient-to-r from-safi-primary to-safi-accent bg-clip-text text-transparent;
+  }
+}
+
+/* Leaflet map overrides */
+.leaflet-container {
+  @apply rounded-safi;
+  font-family: inherit !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-gray-300;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
