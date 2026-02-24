@@ -1,7 +1,6 @@
 import React from 'react';
 import { Landmark, TrendingUp, Users, Wallet } from 'lucide-react';
 import Card from '../components/common/Card';
-import Button from '../components/common/Button';
 import Loading from '../components/common/Loading';
 import PoolCard from '../components/pools/PoolCard';
 import { useWallet } from '../hooks/useWallet';

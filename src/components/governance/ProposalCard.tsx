@@ -1,5 +1,5 @@
 import React from 'react';
-import { Vote, Clock, User } from 'lucide-react';
+import { Clock, User } from 'lucide-react';
 import Card from '../common/Card';
 import StatusBadge from '../common/StatusBadge';
 import VoteButton from './VoteButton';
