@@ -1,0 +1,18 @@
+{
+  "headline": "GitHub[Tetech-Labs/safiguard-frontend]: [Dashboard] Build Recent Activity Feed Component",
+  "url": "https://github.com/Tetech-Labs/safiguard-frontend/issues/33",
+  "expected_usd": 500.0,
+  "strategy": "锁定明码 bounty；交付代码+run_log+sample_data，并准备自动交割链接。",
+  "raw_expected": "500.00 USD",
+  "bounty_literal": "500 USDC",
+  "source_line": "## 🚨 发现新商机：GitHub[Tetech-Labs/safiguard-frontend]: [Dashboard] Build Recent Activity Feed Component",
+  "kind": "generic_automation",
+  "difficulty": 1.0,
+  "score": 500.0,
+  "oid": "505eb5375ffa1275d4cdb43697b8cf227eaed07a5fc494c8f8c0a34826a8e550",
+  "payout": {
+    "asset": "USDT",
+    "chain": "EVM",
+    "wallet": "0xF57503F99fA20b912200ed90D26d945093136ef5"
+  }
+}
